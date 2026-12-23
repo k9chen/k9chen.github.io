@@ -2,10 +2,10 @@
 layout: about
 title: About
 permalink: /
-subtitle: <a href='https://www.houstonmethodist.org/academic-institute/department-programs/center-for-neuroregeneration/'>Center for Neuroregeneration</a>, HMAI Department of Neurosurgery
+subtitle:
 profile:
   align: right
-  image: newpfp.jpg
+  image: bun.jpg
   image_circular: false # crops the image to make it circular
   address: >
     <span style="font-size:1em;"></span>
@@ -16,9 +16,9 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
 ---
-<p style="text-align: justify;">Hi! I am an incoming PhD student in neuroscience at <a href='https://weill.cornell.edu/'>Weill Cornell Medicine</a> at <a href='https://www.houstonmethodist.org/'>Houston Methodist</a>. Previously, I studied neuroscience and bioethics at <a href='https://www.virginia.edu/'>UVA</a> as an undergrad and worked on treating ischemic stroke using immunotherapies with Dr. <a href='https://med.virginia.edu/faculty/faculty-listing/qga3zx/'>Jianjie Ma</a> at <a href='https://med.virginia.edu/'>UVA School of Medicine</a>. I have also worked on developing quantitative MRI methods for peripheral nerve imaging with Dr. <a href='https://www.barrowneuro.org/person/richard-dortch-phd/'>Richard Dortch</a> at <a href='https://www.barrowneuro.org/'>Barrow Neurological Institute</a>.</p>
+<p style="text-align: justify;">I'm a <b>first-year PhD student</b> in neuroscience at <a href='https://weill.cornell.edu/'>Weill Cornell Medicine</a> and a visiting graduate research fellow at <a href='https://www.houstonmethodist.org/'>Houston Methodist</a>, currently doing my rotations with Muralidhar Hegde, John P. Cooke, and Philip Horner.
 
-<p style="text-align: justify;">My research interests broadly lie in elucidating neuroimmune and neurovascular mechanisms of neurologic disease and injury to guide the development of targeted therapeutic interventions.</p>
+<p style="text-align: justify;">Previously, I studied neuroscience and bioethics at <a href='https://www.virginia.edu/'>UVA</a> for undergrad and worked on NETosis-driven neuroinflammation in ischemic stroke with <a href='https://med.virginia.edu/faculty/faculty-listing/qga3zx/'>Jianjie Ma</a> at <a href='https://med.virginia.edu/'>UVA School of Medicine</a>. I'm broadly interested in the interplay between the <b>nervous system, vasculature, and immune cells</b> to guide the discovery of mechanisms and therapies for cerebrovascular and neurodegenerative diseases.</p>
 
 <p style="text-align: justify;">
   Contact:
