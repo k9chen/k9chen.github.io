@@ -53,6 +53,7 @@ social: false # includes social icons at the bottom of the page
   <ul>
   <li>Preparing a manuscript from undergrad :/</li>
   <li>Building my seemingly endless gunpla backlog :D</li>
+  <li Managing my fantasy football team in the playoffs</li>
   </ul>
 </details>
 
