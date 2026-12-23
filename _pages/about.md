@@ -15,7 +15,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
 ---
-<p style="text-align: justify;">I'm a first-year PhD student in neuroscience at <a href='https://weill.cornell.edu/'>Weill Cornell Medicine</a> and a visiting graduate research fellow at <a href='https://www.houstonmethodist.org/'>Houston Methodist</a>, currently doing my rotations with Muralidhar Hegde, John P. Cooke, and Philip Horner.</p>
+<p style="text-align: justify;">I'm a <b>first-year PhD student</b> in neuroscience at <a href='https://weill.cornell.edu/'>Weill Cornell Medicine</a> and a visiting graduate research fellow at <a href='https://www.houstonmethodist.org/'>Houston Methodist</a>, currently doing my rotations with Muralidhar Hegde, John P. Cooke, and Philip Horner.</p>
 
 <p style="text-align: justify;">Previously, I studied neuroscience and bioethics at <a href='https://www.virginia.edu/'>UVA</a> for undergrad and worked on NETosis-driven neuroinflammation in ischemic stroke with <a href='https://med.virginia.edu/faculty/faculty-listing/qga3zx/'>Jianjie Ma</a> at <a href='https://med.virginia.edu/'>UVA School of Medicine</a>. I'm broadly interested in the interplay between the nervous system, vasculature, and immune cells to guide the discovery of mechanisms and therapies for cerebrovascular and neurodegenerative diseases.</p>
 
