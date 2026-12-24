@@ -17,7 +17,7 @@ social: false # includes social icons at the bottom of the page
 ---
 <p style="text-align: justify;">I'm a <b>first-year PhD student</b> in neuroscience at <a href='https://weill.cornell.edu/'>Weill Cornell Medicine</a> and a visiting graduate research fellow at <a href='https://www.houstonmethodist.org/academic-institute/research/'>Houston Methodist Research Institute</a>, currently doing my rotations with <a href='https://scholars.houstonmethodist.org/en/persons/muralidhar-hegde/'>Muralidhar Hegde</a>, <a href='https://scholars.houstonmethodist.org/en/persons/john-p-cooke/'>John P. Cooke</a>, and <a href='https://scholars.houstonmethodist.org/en/persons/philip-j-horner-2/'>Philip Horner</a>.</p>
 
-<p style="text-align: justify;">Previously, I studied neuroscience and bioethics at <a href='https://www.virginia.edu/'>UVA</a> for undergrad and worked on NETosis-driven neuroinflammation in ischemic stroke with <a href='https://med.virginia.edu/faculty/faculty-listing/qga3zx/'>Jianjie Ma</a> at <a href='https://med.virginia.edu/'>UVA School of Medicine</a>. I'm broadly interested in the interplay between the <b>nervous system, vasculature, and immune cells</b> to guide the discovery of the cellular and molecular alterations underlying cerebrovascular dysfunctions and the development of therapies.</p>
+<p style="text-align: justify;">Previously, I studied neuroscience and bioethics at <a href='https://www.virginia.edu/'>UVA</a> for undergrad and worked on NETosis-driven neuroinflammation in ischemic stroke with <a href='https://med.virginia.edu/faculty/faculty-listing/qga3zx/'>Jianjie Ma</a> at <a href='https://med.virginia.edu/'>UVA School of Medicine</a>. I'm broadly interested in the interplay between the <b>nervous system, vasculature, and immune cells</b> to guide the discovery of the cellular and molecular alterations underlying cerebrovascular dysfunctions and the development of therapeutics.</p>
 
 <p style="text-align: justify;">
   Contact:
@@ -53,7 +53,9 @@ social: false # includes social icons at the bottom of the page
   <ul>
   <li>Surviving the Houston weather and G1 :')</li>
   <li>Preparing a manuscript from undergrad :/</li>
-  <li>Building my seemingly endless gunpla backlog :D</li>
+  <li>Building my endless gunpla backlog :D</li>
+  <li>Reading things written by Borges :O</li>
+  <li>Finding people with whom to play Catan :(</li>
   </ul>
 </details>
 
