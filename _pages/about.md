@@ -53,9 +53,6 @@ social: false # includes social icons at the bottom of the page
   <ul>
   <li>Surviving the Houston weather and G1 :')</li>
   <li>Preparing a manuscript from undergrad :/</li>
-  <li>Building my endless gunpla backlog :D</li>
-  <li>Reading things written by Borges :O</li>
-  <li>Finding people with whom to play Catan :(</li>
   </ul>
 </details>
 
