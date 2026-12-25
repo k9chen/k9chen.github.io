@@ -53,6 +53,12 @@ social: false # includes social icons at the bottom of the page
   <ul>
   <li>Surviving the Houston weather and G1 :')</li>
   <li>Preparing a manuscript from undergrad :/</li>
+  <li>Building the FM 1/100 Gundam Aerial :D</li>
+  <li>Finding matcha-flavored things to eat :O</li>
+  <li>Reading things written by Borges :3</li>
+  <li>Managing my fantasy football team >:)</li>
+  <li>Larping on arXiv and r/math :P</li>
+
   </ul>
 </details>
 

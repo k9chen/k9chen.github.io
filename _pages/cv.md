@@ -2,7 +2,7 @@
 layout: page
 permalink: /vitæ/
 title: Vitæ
-description: If the embedded PDF file does not appear, you can download it <a href='/assets/pdf/Vitæ.pdf'><u>here</u></a> for viewing.
+description: If the embedded PDF does not appear, you can download it <a href='/assets/pdf/Vitæ.pdf'><u>here</u></a> for viewing.
 nav: true
 nav_order: 1
 #cv_pdf: Curriculum Vitae.pdf
